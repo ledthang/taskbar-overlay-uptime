@@ -1,5 +1,7 @@
 # Taskbar Overlay Uptime (WPF + .NET 8)
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Mini dashboard overlay cho Windows: luôn nổi, bám gần taskbar, auto refresh, theo dõi service/ping/http endpoint.
 
 ## Kiến trúc
@@ -49,3 +51,7 @@ Sửa file `src/TaskbarOverlayUptime/Config/nodes.json`:
 2. Add click-through toggle + keyboard shortcut.
 3. Detect taskbar edge (trái/phải/dưới) bằng `SHAppBarMessage`.
 4. Add persistence (window size, position, refresh interval).
+
+## License
+
+[MIT](LICENSE).
